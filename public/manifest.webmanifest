@@ -1,0 +1,22 @@
+{
+  "name": "Medical Store Reminder",
+  "short_name": "MedReminder",
+  "description": "Cross-platform medical store reminder and customer management system",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#3b82f6",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/logo.svg",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/logo.svg",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
