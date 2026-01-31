@@ -316,13 +316,8 @@ The app is PWA-ready:
 - Delete `node_modules` and reinstall
 - Clear npm cache: `npm cache clean --force`
 
-## 📄 License
 
-MIT License - Feel free to use and modify for your needs.
 
-## 🙏 Credits
-
-Built with ❤️ using modern web technologies for the Indian medical store community.
 
 ---
 
